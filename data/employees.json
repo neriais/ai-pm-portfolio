@@ -1,0 +1,17 @@
+{
+  "_note": "Synthetic employees. Names are invented and refer to no real person.",
+  "employees": [
+    {"id": "E001", "name": "Dana Okafor-Lind", "role": "warehouse_supervisor", "manager": "M010", "start_date": "2027-01-11",
+     "skills": {"safety_compliance": 2, "people_management": 1, "inventory_systems": 2, "data_literacy": 1}},
+    {"id": "E002", "name": "Ravi Castellanos", "role": "customer_success_manager", "manager": "M011", "start_date": "2027-01-11",
+     "skills": {"client_communication": 3, "data_literacy": 1, "negotiation": 1, "product_knowledge": 1}},
+    {"id": "E003", "name": "Mei Abernathy", "role": "operations_analyst", "manager": "M010", "start_date": "2027-01-18",
+     "skills": {"data_literacy": 2, "sql": 1, "inventory_systems": 1, "client_communication": 2}},
+    {"id": "E004", "name": "Tomas Wyndham", "role": "team_lead", "manager": "M011", "start_date": "2027-01-18",
+     "skills": {"people_management": 3, "feedback_coaching": 3, "data_literacy": 2, "safety_compliance": 2}},
+    {"id": "E005", "name": "Amara Delacroix", "role": "team_lead", "manager": "M010", "start_date": "2027-02-01",
+     "skills": {"people_management": 2, "feedback_coaching": 1, "data_literacy": 2, "safety_compliance": 1}},
+    {"id": "E006", "name": "Jonas Vettriano", "role": "operations_analyst", "manager": "M011", "start_date": "2027-02-01",
+     "skills": {"data_literacy": 3, "sql": 2, "inventory_systems": 2, "client_communication": 1}}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "_note": "Synthetic data for a fictional company. Skill levels run from 1 (awareness) to 4 (expert).",
+  "roles": {
+    "warehouse_supervisor": {
+      "title": "Warehouse Supervisor",
+      "required_skills": {"safety_compliance": 3, "people_management": 3, "inventory_systems": 2, "data_literacy": 2}
+    },
+    "customer_success_manager": {
+      "title": "Customer Success Manager",
+      "required_skills": {"client_communication": 3, "data_literacy": 2, "negotiation": 2, "product_knowledge": 3}
+    },
+    "operations_analyst": {
+      "title": "Operations Analyst",
+      "required_skills": {"data_literacy": 3, "sql": 3, "inventory_systems": 2, "client_communication": 2}
+    },
+    "team_lead": {
+      "title": "Team Lead",
+      "required_skills": {"people_management": 3, "feedback_coaching": 3, "data_literacy": 2, "safety_compliance": 2}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_note": "All prices and token counts are ILLUSTRATIVE INPUTS chosen by the author. They are not vendor prices. Replace them with current figures from the vendor's pricing page before using the output for a decision.",
+  "models": {
+    "small_model": {"input_per_million_tokens_usd": 0.50, "output_per_million_tokens_usd": 2.00, "context_window_tokens": 200000},
+    "large_model": {"input_per_million_tokens_usd": 3.00, "output_per_million_tokens_usd": 15.00, "context_window_tokens": 200000}
+  },
+  "features": [
+    {"name": "Feedback rewrite", "requests_per_user_per_month": 6, "calls_per_request": 1, "input_tokens_per_call": 900, "output_tokens_per_call": 350},
+    {"name": "Policy Q&A with retrieval", "requests_per_user_per_month": 10, "calls_per_request": 1, "input_tokens_per_call": 3500, "output_tokens_per_call": 250},
+    {"name": "Onboarding plan agent", "requests_per_user_per_month": 0.2, "calls_per_request": 8, "input_tokens_per_call": 4000, "output_tokens_per_call": 500}
+  ],
+  "active_users": [500, 2000, 5000],
+  "sensitivity": {"output_token_multiplier": 1.5}
+}
