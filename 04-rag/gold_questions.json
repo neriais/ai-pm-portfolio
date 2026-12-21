@@ -1,0 +1,23 @@
+{
+  "_note": "Author-written questions with the section that answers each one. Questions with expected null have no answer in the corpus and test abstention.",
+  "questions": [
+    {"q": "How much will the company pay toward my degree each year?", "expected": "tuition-assistance#Annual limit"},
+    {"q": "I've been here four months full time. Can I get tuition assistance yet?", "expected": "tuition-assistance#Eligibility"},
+    {"q": "What grade do I need to get my graduate course reimbursed?", "expected": "tuition-assistance#Grade requirement"},
+    {"q": "Do I have to pay tuition money back if I quit?", "expected": "tuition-assistance#Repayment on departure"},
+    {"q": "Which courses must a new hire finish in the first month?", "expected": "compliance-training#Mandatory courses"},
+    {"q": "When is the yearly deadline to redo the ethics and privacy courses?", "expected": "compliance-training#Annual renewal"},
+    {"q": "What happens if my mandatory training is overdue?", "expected": "compliance-training#Overdue training"},
+    {"q": "My course shows overdue but I completed it. Who fixes that?", "expected": "compliance-training#Disputed completion records"},
+    {"q": "How many paid hours a week can I use for learning?", "expected": "learning-time#Weekly allowance"},
+    {"q": "Can my supervisor move my learning booking in December?", "expected": "learning-time#Scheduling for shift workers"},
+    {"q": "Does the company pay if I fail a certification exam and retake it?", "expected": "certification-reimbursement#Exam attempts"},
+    {"q": "How long do I have to upload my exam receipt?", "expected": "certification-reimbursement#Claim process"},
+    {"q": "How often do mentoring pairs meet?", "expected": "mentoring-program#Time commitment"},
+    {"q": "Can I stop working with my mentor before the six months end?", "expected": "mentoring-program#Ending a match early"},
+    {"q": "Can a manager send AI-written feedback straight to an employee?", "expected": "performance-feedback#Use of AI drafting tools"},
+    {"q": "What is the dress code for the Rotterdam office?", "expected": null},
+    {"q": "How many vacation days do I get after five years?", "expected": null},
+    {"q": "What is the stock ticker symbol for our parent company?", "expected": null}
+  ]
+}

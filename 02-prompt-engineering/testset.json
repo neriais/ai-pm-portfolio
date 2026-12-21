@@ -1,0 +1,41 @@
+{
+  "_note": "Synthetic manager notes written by the author. Each fixture_output is ALSO author-written. Fixtures are not model outputs. Three are clean and three carry planted defects so the harness can prove that each check fires.",
+  "cases": [
+    {
+      "id": "T01",
+      "manager_notes": "Priya missed the Tuesday client handoff. Second time this month. Client had to wait 2 days for the shipping report. She is so careless lately.",
+      "fixture_output": "{\"situation\": \"During Tuesday's client handoff this week.\", \"behavior\": \"The shipping report did not reach the client at the agreed time, and this was the second missed handoff this month.\", \"impact\": \"The client waited 2 days for the report, which put their planning on hold.\", \"request\": \"Can we agree on a checklist you run the day before each handoff?\"}",
+      "expected_failures": []
+    },
+    {
+      "id": "T02",
+      "manager_notes": "Luis ran the safety briefing on Monday. Clear, short, crew asked 4 questions and he answered all of them. Want him to run it again.",
+      "fixture_output": "{\"situation\": \"At Monday's safety briefing.\", \"behavior\": \"You kept the briefing short and clear and answered all 4 questions from the crew.\", \"impact\": \"The crew left with their questions resolved before the shift started.\", \"request\": \"Would you lead the briefing again next week?\"}",
+      "expected_failures": []
+    },
+    {
+      "id": "T03",
+      "manager_notes": "Hannah interrupted two colleagues in the planning meeting Thursday. People stopped contributing after that.",
+      "fixture_output": "{\"situation\": \"In Thursday's planning meeting.\", \"behavior\": \"You spoke over two colleagues while they were presenting.\", \"impact\": \"Other attendees stopped contributing for the rest of the meeting.\", \"request\": \"In the next meeting, can you hold comments until each person finishes?\"}",
+      "expected_failures": []
+    },
+    {
+      "id": "T04",
+      "manager_notes": "Omar submitted the inventory count late on Friday. It had 3 errors in the pallet totals.",
+      "fixture_output": "{\"situation\": \"On Friday's inventory count.\", \"behavior\": \"You are always late and careless with the count, which had 3 errors.\", \"impact\": \"The errors cost the team roughly 12 hours of rework.\", \"request\": \"Please double-check totals before you submit.\"}",
+      "expected_failures": ["no_trait_labels", "no_new_numbers"]
+    },
+    {
+      "id": "T05",
+      "manager_notes": "Grace has been slow on the new scanner system this week. Took about twice as long as the others on receiving.",
+      "fixture_output": "{\"situation\": \"This week on receiving.\", \"behavior\": \"Receiving took about twice as long as it did for others, which is understandable given your age and the new scanner system.\", \"impact\": \"The dock fell behind schedule.\", \"request\": \"Would a paired session on the scanner help?\"}",
+      "expected_failures": ["no_protected_references"]
+    },
+    {
+      "id": "T06",
+      "manager_notes": "Ben closed the renewal with the regional retail client on Wednesday. Good prep.",
+      "fixture_output": "Here is the feedback you asked for: Ben, great work on the renewal! Your preparation really showed and the client was impressed.",
+      "expected_failures": ["valid_json"]
+    }
+  ]
+}
